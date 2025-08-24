@@ -8,7 +8,7 @@ The biggest change for me is that I now think about testing before I even start 
 
 Thinking this way forces me to design the software better. To make testing easier, I separated the code into logical parts: one class for the Contact data itself and another (ContactService) to handle the logic. It just makes everything cleaner and easier to manage.
 
-For me, the key to building functional and secure software is turning those rules into automated tests. I wrote a bunch of tests that checked not only the "happy path" (when everything goes right) but also what happens when things go wrong.
+For me, the key to building functional and secure software is turning those rules into automated tests. I wrote a bunch of tests that checked not only when everything goes right but also what happens when things go wrong.
 
 This is also how I handled security. I learned that a huge part of writing secure code is simply being strict about the data you allow. I wrote specific tests that tried to create a contact with a first name that was too long or a phone number with too few digits. When those tests confirmed that my program rejected the bad data, I knew my validation was working.
 
